@@ -1,0 +1,35 @@
+# 构建与调试目录（不入库）
+.build/
+.workbuddy/
+记忆库.md
+附件/
+__pycache__/
+*.pyc
+
+# 备份与中间产物
+*.bak
+*.bak_*
+*.tmp
+*.log
+dump_*.txt
+
+# 视频与音频素材
+*.mp4
+*.wav
+*.mov
+
+# 密钥与凭据（防误传 GitHub）
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets*
+keys.json
+credentials.json
+token*.txt
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
